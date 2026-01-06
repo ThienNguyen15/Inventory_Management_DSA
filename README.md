@@ -1,1 +1,2 @@
-# Inventory_Management_DSA
+# Assignment_Data_Structures_and_Algorithms_2
+Design inventory data functions and structures
