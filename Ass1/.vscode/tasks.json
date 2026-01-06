@@ -1,0 +1,25 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Build with MinGW-w64",
+        "type": "shell",
+        "command": "C:\\msys64\\mingw64\\bin\\g++.exe",
+        "args": [
+          "-std=c++17",
+          "-g",
+          "-Wall",
+          "-Wextra",
+          "-I", "C:/GIT/DSA/Ass1/include",
+          "-I", "C:/GIT/DSA/Ass1/src",
+          "C:/GIT/DSA/Ass1/src/main.cpp",
+          "-o", "C:/GIT/DSA/Ass1/main.exe"
+        ],
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        }
+      }
+    ]
+  }
+  

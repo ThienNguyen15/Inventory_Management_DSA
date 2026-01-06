@@ -1,0 +1,15 @@
+cd..
+cd .\DSA\
+cd .\Ass2\
+cd .\initial
+$env:Path = "C:\msys64\mingw64\bin;" + $env:Path
+Get-Command g++
+g++ -g -I include -I src -std=c++17 `
+    src\main.cpp `
+    src\test\tc_xmap.cpp `
+    src\test\tc_heap.cpp `
+    src\test\tc_compressor.cpp `
+    -o main2.exe
+
+.\main2.exe
+ 
